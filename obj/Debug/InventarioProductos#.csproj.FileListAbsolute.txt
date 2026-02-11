@@ -1,0 +1,16 @@
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\obj\Debug\InventarioProductos#.csproj.AssemblyReference.cache
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\obj\Debug\InventarioProductos_.Form1.resources
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\obj\Debug\InventarioProductos_.Properties.Resources.resources
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\obj\Debug\InventarioProductos#.csproj.GenerateResource.cache
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\obj\Debug\InventarioProductos#.csproj.CoreCompileInputs.cache
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\bin\Debug\InventarioProductos#.exe.config
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\bin\Debug\InventarioProductos#.exe
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\bin\Debug\InventarioProductos#.pdb
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\bin\Debug\EntityFramework.dll
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\bin\Debug\EntityFramework.xml
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\obj\Debug\Inventar.84C9DF1B.Up2Date
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\obj\Debug\InventarioProductos#.exe
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\obj\Debug\InventarioProductos#.pdb
+C:\Users\Genesis Almanzar M\Downloads\Desarrollo de aplicaciones y sistemas informaticos\InventarioProductos#\InventarioProductos#\obj\Debug\InventarioProductos#.exe.config
